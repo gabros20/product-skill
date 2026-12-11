@@ -60,6 +60,26 @@
     "should_trigger": true
   },
   {
+    "id": "positive-explore-brainstorm",
+    "prompt": "I built a small app that reads recipes aloud while I cook. Brainstorm what else this app could do and who else it could serve.",
+    "should_trigger": true
+  },
+  {
+    "id": "positive-explore-worth-building",
+    "prompt": "Is my idea worth building? It's a shared packing-list app for families going on trips.",
+    "should_trigger": true
+  },
+  {
+    "id": "positive-explore-market-gaps",
+    "prompt": "Find gaps in the market for tools that help teachers run live classroom quizzes.",
+    "should_trigger": true
+  },
+  {
+    "id": "positive-explore-who-else",
+    "prompt": "I made a phone timer for my climbing training. Who else could use this, and should I reshape it into something bigger?",
+    "should_trigger": true
+  },
+  {
     "id": "negative-near-miss-design",
     "prompt": "Design the onboarding screens and visual style for our new mobile app.",
     "should_trigger": false
@@ -82,6 +102,16 @@
   {
     "id": "negative-near-miss-growth",
     "prompt": "Set up an A/B test on the signup funnel to improve activation conversion.",
+    "should_trigger": false
+  },
+  {
+    "id": "negative-near-miss-marketing-positioning-copy",
+    "prompt": "Write the homepage hero headline and tagline that position us against Notion for our launch.",
+    "should_trigger": false
+  },
+  {
+    "id": "negative-near-miss-growth-experiment",
+    "prompt": "Design an experiment to lift trial-to-paid conversion on our live pricing page and tell us the sample size we need.",
     "should_trigger": false
   },
   {

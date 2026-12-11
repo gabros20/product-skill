@@ -33,6 +33,7 @@ already-validated problem can go straight to PRD.
 
 | User intent | Reference | Expected contribution |
 |---|---|---|
+| Explore a raw idea: brainstorm, gaps, who else, reshape, "worth building?" | `references/opportunity.md` | Vision playback, capability matrix, Opportunity map (≥3 shapes) |
 | Discover the problem / synthesize research | `references/discovery.md` | Opportunity Solution Tree, interview plan/synthesis, JTBD |
 | Set vision and strategy | `references/strategy.md` | Strategy kernel, vision, Lean Canvas |
 | Position and define the value proposition | `references/positioning.md` | Positioning statement, value-prop canvas, segment |

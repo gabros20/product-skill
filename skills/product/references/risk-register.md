@@ -80,13 +80,16 @@ Every register entry resolves to exactly one of four verdicts — never "Kill" (
 3. **Pivot first** — the evidence contradicts the current framing; return to `discovery.md` before continuing.
 4. **Don't build yet** — evidence and hierarchy level are both too low; state what would need to change to reopen it.
 
+For a whole idea (not one feature request), "Don't build yet" — or any stop, keep-personal or kill call — needs an `opportunity.md` Opportunity map with ≥3 shapes and the **strongest reshape** shown to fail too (no verdict before divergence). Kill criteria attach to a named shape, never to the idea's first framing; "Pivot first" routes back to `opportunity.md` when the framing, not the problem, is wrong. A refuted claim is not a refuted idea.
+
 ## Strategy red-team
 
 Run this pass on a completed `strategy.md` or `prd.md` before sign-off (phuryn/pm-skills — https://github.com/phuryn/pm-skills):
 1. **Steelman** — restate the strategy/PRD in its strongest possible form, as if presenting it to its most sympathetic backer.
 2. **Attack** — a second pass (or a second agent) attacks every pillar for the weakest assumption, the most likely competitive response, and the resource or timing risk most likely to break it.
+   **Expand** — paired with every Attack: a gap-finder reads the same evidence for what it opens (an unserved segment, a rival's failure, a reshape) and feeds `opportunity.md`. An attack without its expand pass may not end in a verdict.
 3. **Rank** — score each attack by **impact × likelihood × cheapness-to-test**; cheap-to-test-and-high-impact items go to `discovery.md` as experiments immediately, not to the backlog.
-4. **Kill-criteria** — for the top-ranked risks, write the explicit condition under which the team would abandon or pivot the strategy, decided now, before commitment bias sets in.
+4. **Kill-criteria** — for the top-ranked risks of a named shape, write the explicit condition under which the team would abandon or pivot the strategy, decided now, before commitment bias sets in.
 5. **Close the loop** — revise the artifact in place and keep a review changelog: each adopted attack → the section it changed; each rejected attack → why. A red-team whose findings can't be traced to a change (or a stated rejection) didn't happen.
 
 ## Pre-mortem

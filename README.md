@@ -16,7 +16,8 @@ doesn't own, and never silently invokes them.
 
 A **faceted router**: pick one primary job × at most one product-type overlay.
 
-**Primary jobs** — discovery · strategy · positioning · business-model & pricing · market sizing &
+**Primary jobs** — explore (raw idea → Vision playback → Opportunity map with ≥3 product shapes,
+before any verdict) · discovery · strategy · positioning · business-model & pricing · market sizing &
 competition · PRD & acceptance criteria · prioritization & roadmap · success metrics & metric-trees ·
 risk/assumption register.
 
@@ -28,7 +29,8 @@ mapping, **eval sets as acceptance criteria**, human-in-the-loop scoping, non-de
 cost/safety as product risks, and model choice as a product decision. Plus metric-tree
 decomposition and a living risk register — the gaps the existing PM-skill ecosystem doesn't cover.
 
-Every method is grounded in its named framework — Teresa Torres (Continuous Discovery, Opportunity
+Every method is grounded in its named framework — Kim & Mauborgne (strategy canvas, ERRC grid), Ulwick
+(outcome-driven innovation), Teresa Torres (Continuous Discovery, Opportunity
 Solution Tree), The Mom Test, Christensen (JTBD), Rumelt (strategy kernel), Osterwalder (Business
 Model & Value Proposition Canvas), Moore & Dunford (positioning), the RICE/ICE/Kano/MoSCoW
 prioritization set, North Star / HEART / AARRR metrics, and TAM/SAM/SOM with calibrated confidence.
@@ -44,6 +46,7 @@ Or use it in Codex with `$product`.
 ## Examples
 
 ```text
+$product is my side project worth building? brainstorm who else could use it   # → Opportunity map
 $product turn this rough idea into a validated problem and an opportunity solution tree
 $product write a PRD for the new onboarding flow, SaaS product
 $product define acceptance criteria for our AI support agent   # → eval set + thresholds
@@ -53,7 +56,8 @@ $product build a metric tree from our north-star metric
 
 ## Outputs
 
-Validated problem statements, strategy kernels, positioning statements, Business Model / Lean
+Opportunity maps (≥3 product shapes with gap evidence, probe and kill criterion each), validated
+problem statements, strategy kernels, positioning statements, Business Model / Lean
 Canvases, market sizing with confidence, PRDs (one-pager ↔ full ↔ machine-readable), prioritized
 backlogs with framework divergence, metric trees, a living risk register, and a `handoff.yaml`
 companion that feeds `design` and `architecture` downstream.
@@ -61,7 +65,7 @@ companion that feeds `design` and `architecture` downstream.
 ## Repository layout
 
 ```
-skills/product/          runtime skill (SKILL.md + 15 references + agents/openai.yaml)
+skills/product/          runtime skill (SKILL.md + 16 references + agents/openai.yaml)
 evals/                   activation · traversal · output · compression-ablation fixtures
 docs/                    installation and usage
 .codex-plugin/           plugin manifest

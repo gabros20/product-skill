@@ -10,6 +10,39 @@ The release procedure synchronizes `.codex-plugin/plugin.json`, this changelog, 
 ### Added
 - Queue unreleased changes here.
 
+## [0.5.0] — 2026-12-11
+
+### Added
+- **Explore** primary job, new `references/opportunity.md`, placed first in the router: a raw idea
+  or "is this worth building?" gets a **Vision playback** gate (capabilities × users × moments × the
+  combination, owner-confirmed, founder's words stored verbatim) before any market search; a
+  first-principles atomic need with Ulwick desired outcomes; seven expansion lenses (adjacent
+  users, adjacent jobs, second-order effects, constraint inversion, reshape, 10× for one segment,
+  nonconsumption); a rival × capability matrix with combination search, strategy canvas and ERRC
+  grid; public-need mining in people's own words (1–3★ reviews, issue trackers, accommodation
+  requests, paid workarounds, lead users), tagged Inference until a probe confirms; an
+  **Exploration interview** in waves of 2–4 steering questions; and the **Opportunity map** (≥3
+  shapes, each with gap evidence, cheapest probe, ranged upside and its own kill criterion) plus a
+  **Shapes considered** log.
+- Universal invariants **No verdict before divergence** and **A refuted claim is not a refuted
+  idea; a rival found is a data point**. "Discovery before solution" now reads diverge first, then
+  validate harshly.
+- Evals: four Explore activation cases, two near-misses (positioning copy → `marketing`, live-funnel
+  experiment → `growth`), traversal `explore-raw-idea`, output `explore-opportunity-map`, ablation
+  `retains-no-verdict-before-divergence`.
+
+### Changed
+- Description activates on brainstorming, "is it worth building", market gaps, who else could use
+  it, and pivot/reshape (and is back under the 600-character target).
+- Standalone context check: a new idea opens with the Vision playback; the Exploration interview
+  is not capped at two rounds (facts are still asked once); new pool question "who else would want
+  this".
+- `discovery.md` pairs the premise-attacking desk investigation with a need-mining pass; raw ideas
+  enter Explore first. `market.md` adds the capability matrix and combination search — the closest
+  competitor is never the verdict. `risk-register.md`: a stop on a whole idea needs the strongest
+  reshape to fail too, kill criteria attach to a named shape, and every red-team Attack is paired
+  with an Expand pass. `positioning.md` takes beachhead candidates from the Opportunity map.
+
 ## [0.4.0] — 2026-11-19
 
 ### Added

@@ -1,14 +1,13 @@
 ---
 name: product
 description: >-
-  Decide what to build, for whom, and why, then specify it for delivery — product discovery,
-  strategy, and PRDs across websites, web/SaaS apps, mobile, agentic/AI products, and internal
-  tools. Use for opportunity discovery, user and market research, jobs-to-be-done, strategy and
-  positioning, business-model and pricing, dunning/billing-failure recovery, market sizing, PRDs
-  and acceptance criteria,
-  prioritization and roadmaps, success metrics and metric-trees, and risk/assumption registers. Not
-  for UI/experience design, implementation, system architecture, marketing/GTM, or growth
-  experiments — recommend those sibling skills.
+  Decide what to build, for whom, and why, then specify it — product discovery, strategy, and PRDs
+  for websites, SaaS, mobile, agentic/AI products, and internal tools. Use to explore or
+  brainstorm an idea or features (is it worth building, who else could use it, market gaps, pivot
+  or reshape), for user research, jobs-to-be-done, positioning, business model and pricing,
+  dunning, market sizing, PRDs, acceptance criteria, prioritization and roadmaps, success
+  metrics, and risk registers. Not for UI design, implementation, architecture, marketing/GTM, or
+  growth experiments — recommend those siblings.
 ---
 
 # Product Strategy
@@ -16,9 +15,10 @@ description: >-
 ## Mission and boundary
 
 Decide what to build, for whom, and why it matters — then specify it precisely enough that design
-and engineering can build the right thing. Own the front of the product lifecycle: discovery,
-strategy, definition, prioritization, and the measures of success. Produce validated problems,
-strategy, positioning, PRDs, prioritized roadmaps, success metrics, and a living risk register.
+and engineering can build the right thing. Own the front of the product lifecycle: exploration,
+discovery, strategy, definition, prioritization, and the measures of success. Produce opportunity
+maps, validated problems, strategy, positioning, PRDs, prioritized roadmaps, success metrics, and a
+living risk register.
 
 Own the *decision* about what to build; not its execution. Experience and UI design belong to
 `design`; production code to `frontend`, server behavior to `backend`, the analytical data plane to
@@ -41,7 +41,10 @@ Before producing anything the user will have to live with:
 2. **Size it.** Reversible and small → proceed, stating assumptions. New, costly or hard to undo →
    check.
 3. **Ask only what the owner alone knows**, in their words: one round, at most four, highest
-   leverage first, each with a recommended answer ("ok" accepts all). Two rounds at most.
+   leverage first, each with a recommended answer ("ok" accepts all). Two rounds at most. A new
+   idea or "is this worth building?" opens with the **Vision playback** in
+   [Opportunity](references/opportunity.md); its **Exploration interview** is not capped — facts
+   are still asked once, but steering questions on new findings are not re-asks.
 4. **No or thin answers → decide as the expert.** Record each assumption with its basis and cost to
    reverse; prefer the reversible option; show the cheapest proof early.
 5. **No way to ask → never block.** Proceed, and open the artifact with the assumptions and the
@@ -58,7 +61,9 @@ This pack's questions (a pool — ask the top four that step 1 left open):
 4. What is fixed: deadline, budget, team size, platform? (Recommended: one small team, the smallest
    version that tests the riskiest assumption.)
 5. What decision must this work settle: whether to build it, what to build first, or the exact spec?
-   (Recommended: whether to build it.)
+   (Recommended: whether to build it — after the shapes are explored, not before.)
+6. For a new idea: who else, beyond the first user you pictured, would want this — and what would
+   they need it to do? (Recommended: name them all; Explore tests which segment holds the gap.)
 
 Discovery is this pack's own job, so a family run inherits these answers instead of re-asking
 them: they seed the outcome and the inward look in [Discovery](references/discovery.md)
@@ -77,6 +82,7 @@ them: they seed the outcome and the inward look in [Discovery](references/discov
 
 | User intent | Read | Produce |
 |---|---|---|
+| Explore a raw idea: brainstorm, find gaps, who else could use it, reshape or pivot, "is this worth building?" | [Opportunity](references/opportunity.md) | Vision playback, capability matrix, need-mining log, Opportunity map (≥3 shapes), Shapes considered |
 | Discover the problem, talk to users, synthesize research | [Discovery](references/discovery.md) | Opportunity Solution Tree, interview plan/synthesis, validated problem, JTBD |
 | Set product vision and strategy | [Strategy](references/strategy.md) | Strategy kernel, vision, principles, Lean Canvas |
 | Position the product and define its value proposition | [Positioning](references/positioning.md) | Positioning statement, value-proposition canvas, beachhead (segment/audience) selection with disqualifiers, proof-backed claim ledger |
@@ -99,9 +105,14 @@ them: they seed the outcome and the inward look in [Discovery](references/discov
 
 ## Universal invariants
 
-- **Discovery before solution.** Frame opportunities, not features; never let stakeholders design
-  the solution before the problem is validated. When uncertainty is about desirability, run the
-  cheapest probe that tells the harshest truth before committing to build.
+- **Diverge, then validate harshly.** Explore before judging: a raw idea gets the Vision playback
+  and ≥3 shapes before any market search or verdict. Then frame opportunities, not features; never
+  let stakeholders design the solution before the problem is validated; run the cheapest probe that
+  tells the harshest truth before committing to build.
+- **No verdict before divergence.** No "don't build / keep it personal / kill" until Explore ran
+  with ≥3 shapes and the strongest reshape fails too.
+- **A refuted claim is not a refuted idea; a rival found is a data point, not a verdict.** Ask what
+  the rival does not do and whom it fails — compete, integrate, or own where it fails.
 - **Label evidence.** Tag every claim as Fact (source-supported), Inference (reasoned), or
   Assumption (unvalidated). Assumptions flow to the risk register, not into a fabricated fact.
 - **Numbers carry calibrated confidence.** Market sizes and metric targets are ranges with a
@@ -146,7 +157,8 @@ Before completion:
 
 Load only what the selected route requires.
 
-- Primary jobs: [discovery](references/discovery.md) · [strategy](references/strategy.md) ·
+- Primary jobs: [opportunity](references/opportunity.md) · [discovery](references/discovery.md) ·
+  [strategy](references/strategy.md) ·
   [positioning](references/positioning.md) · [business-model](references/business-model.md) ·
   [market](references/market.md) · [prd](references/prd.md) ·
   [prioritization](references/prioritization.md) · [metrics](references/metrics.md) ·

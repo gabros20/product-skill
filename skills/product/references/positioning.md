@@ -130,9 +130,9 @@ become the default choice within that niche — before expanding to an adjacent 
 segment knocks over the next, like bowling pins. Never position for "everyone" or split go-to-market
 attention across multiple unrelated segments pre-chasm. Winning the niche means delivering the
 **whole product** — the core plus every ancillary piece (integrations, support, compliance) that
-segment needs to be fully satisfied — not just the core feature set. Reuse
-[Discovery](discovery.md)'s opportunity scoring and [Market](market.md)'s competitor set to choose
-the beachhead; don't re-score segments from scratch here.
+segment needs — not just the core feature set. Choose
+from an [Opportunity](opportunity.md) map's segments when one exists, reusing
+[Discovery](discovery.md)'s scoring and [Market](market.md)'s competitor set; don't re-score here.
 
 **Choosing among candidate beachheads.** Moore's market-development checklist (*Crossing the
 Chasm*, "Target the Point of Attack") runs in two passes. Gate first — a segment scoring low on any

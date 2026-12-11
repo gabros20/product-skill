@@ -8,6 +8,7 @@ Read when:
 - An idea needs a validated-problem check before strategy or a PRD is written.
 
 Skip when:
+- The input is a raw idea, or "is this worth building?", with no shape chosen yet → `opportunity.md` first; Explore precedes Discovery.
 - The problem is already validated and the ask is strategy, positioning, or a PRD → `strategy.md`, `positioning.md`, `prd.md`.
 - The ask is about assumption/evidence bookkeeping after discovery → `risk-register.md`.
 - The ask is usability testing or design-DNA extraction on an existing UI → recommend the `design` skill.
@@ -72,7 +73,7 @@ Before building anything, run the cheapest artifact that tells the harshest trut
 
 ## Autonomous desk investigation
 
-Before or between interviews, run agent-driven desk research to pre-form hypotheses cheaply: mine public forums, review sites, support tickets, and competitor gaps for recurring complaints and workarounds (deanpeters/Product-Manager-Skills). Treat every finding as an **Inference**, not a Fact, until a Mom Test interview or a Proof-of-Life probe confirms it with a real commitment. Brief the investigation to attack the premise rather than confirm it ("challenge my assumption that X; don't repeat it unless the evidence supports it"), to start from the expensive failure rather than a technology looking for a use, and to preserve source, date, geography, sample, and caveat for every figure it returns — see `market.md` for how figures are recorded.
+Before or between interviews, run agent-driven desk research to pre-form hypotheses cheaply: mine public forums, review sites, support tickets, and competitor gaps for recurring complaints and workarounds (deanpeters/Product-Manager-Skills). Treat every finding as an **Inference**, not a Fact, until a Mom Test interview or a Proof-of-Life probe confirms it with a real commitment. Brief the investigation to attack the premise rather than confirm it ("challenge my assumption that X; don't repeat it unless the evidence supports it"), and pair it with a need-mining pass over the same sources that looks for unmet needs and adjacent users in people's own words (`opportunity.md` §5) — the attack tests the claim, the pairing finds what the evidence opens. Brief both to start from the expensive failure rather than a technology looking for a use, and to preserve source, date, geography, sample, and caveat for every figure it returns — see `market.md` for how figures are recorded.
 
 ## Artifact templates
 

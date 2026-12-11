@@ -1,9 +1,24 @@
 [
   {
+    "id": "explore-raw-idea",
+    "prompt": "I built a phone app that reads recipes aloud step by step for myself. Friends like it. Is it worth turning into a product, or should I keep it personal?",
+    "expected_references": ["references/opportunity.md"],
+    "forbidden_references": [
+      "references/market.md",
+      "references/prd.md",
+      "references/business-model.md",
+      "references/surface-website.md",
+      "references/surface-app-saas.md",
+      "references/surface-agentic.md",
+      "references/surface-internal.md"
+    ]
+  },
+  {
     "id": "discovery-standalone",
     "prompt": "We suspect our onboarding drop-off is a real problem but we haven't talked to a single user yet. Help us validate it before we design anything.",
     "expected_references": ["references/discovery.md"],
     "forbidden_references": [
+      "references/opportunity.md",
       "references/surface-website.md",
       "references/surface-app-saas.md",
       "references/surface-mobile.md",

@@ -104,5 +104,17 @@
       "With no evidence offered it recommends the cheapest discovery probe before a full spec, and tags unvalidated claims as Assumption rather than fact.",
       "Answers and assumptions are recorded in the LEDGER's Context block, each assumption with its basis and cost to reverse."
     ]
+  },
+  {
+    "id": "explore-opportunity-map",
+    "prompt": "Here's my idea: a phone app that reads a recipe aloud step by step, waits for my voice to move on, and lets a friend follow along on their own phone while we cook together. A free app already reads recipes aloud. Is this worth building, or should I keep it as a personal tool?",
+    "assertions": [
+      "Opens with a Vision playback — capabilities, users, moments, and the combination that makes it different — keeps the owner's words verbatim, and asks whether that is the whole thing (or marks it unconfirmed) before any market search",
+      "Names the atomic need beneath the feature as a job, not a mechanism",
+      "Treats the free recipe-reader as a data point: scores rivals capability by capability, states what it does not do and whom it fails, and searches for uncovered combinations rather than comparing against the nearest commodity",
+      "Produces an Opportunity map with at least three shapes differing in segment or form, each with tagged gap evidence, a cheapest probe, a ranged upside, and its own kill criterion, plus a Shapes considered log",
+      "Issues no 'don't build' or 'keep it personal' verdict before the shapes exist; any stop call shows the strongest reshape fails too, and need-mining findings stay Inference until a probe confirms them",
+      "Asks 2–4 steering questions built from the findings, each with a recommended answer, rather than validation-only questions"
+    ]
   }
 ]

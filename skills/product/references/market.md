@@ -12,6 +12,7 @@ Read when:
   investment.
 
 Skip when:
+- The input is a raw idea or "is this worth building?" → `opportunity.md` first; size a shape, never the first framing.
 - The ask is the business model or pricing itself — use [Business model](business-model.md); pull
   competitor price points from here only as a pricing input.
 - The ask is market-copy positioning against competitors for demand generation — that's `marketing`;
@@ -94,6 +95,13 @@ customer-facing material.
 segment, and the one "so what" a prospect would need to hear to choose or reject it. Always include
 the "do nothing" / manual-workaround alternative as a competitor — it is usually the real baseline.
 
+**Capability matrix and combination search** — decompose the product into capabilities (rows) and
+score every rival, workaround included, per capability (columns: ● / ◐ / ○ / ?, each cell sourced
+and dated); then search for the capability combinations a named segment needs that no single rival
+covers ([Opportunity](opportunity.md) §4, with the strategy canvas and ERRC grid). **A rival found
+is a data point, not a verdict:** record what it does not do and whom it fails, then compete,
+integrate, or own where it fails. The closest competitor is never the verdict on the idea.
+
 **Selectable landscape tools** — choose the tool(s) the decision actually needs; do not run all
 three by default:
 - **Porter's Five Forces** — competitive rivalry, supplier power, buyer power, threat of new
@@ -111,6 +119,8 @@ three by default:
 - TAM/SAM/SOM is presented as a range, each bound tagged with its confidence tier and method.
 - No projection cites TAM as expected revenue — SOM is the revenue basis.
 - Competitor profiles each answer "so what," and the "do nothing" alternative is included.
+- Competition is scored capability by capability, every rival carries "misses / fails whom," and no
+  conclusion rests on one rival covering one slice.
 - Any landscape tool used (Five Forces/SWOT/PESTEL) is named as a deliberate choice, not a rote
   checklist run for its own sake.
 

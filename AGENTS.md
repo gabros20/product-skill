@@ -7,7 +7,8 @@ never in `SKILL.md`.
 
 ## What this skill owns
 
-Product discovery, strategy, positioning, business-model & pricing, market sizing & competition,
+Idea exploration (Vision playback, Opportunity map with ≥3 shapes — no verdict before divergence),
+product discovery, strategy, positioning, business-model & pricing, market sizing & competition,
 PRDs & acceptance criteria, prioritization & roadmaps, success metrics & metric-trees, and the
 risk/assumption register — across websites, web/SaaS apps, mobile, agentic/AI products, and internal
 tools. It owns the *decision* about what to build, not its execution. It recommends siblings

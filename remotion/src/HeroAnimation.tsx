@@ -183,7 +183,7 @@ const SceneRoute: React.FC<{ t: Theme; dur: number }> = ({ t, dur }) => {
       <div style={{ translate: `0 ${y}px`, display: "flex", flexDirection: "column", alignItems: "center", width: 1040 }}>
         <SceneTitle t={t} kicker="route · smallest sufficient set" title="the faceted router" />
         <div style={{ display: "flex", flexDirection: "column", gap: 16, width: "100%", maxWidth: 900 }}>
-          <Lane t={t} label="one primary job" chips={["discovery", "strategy", "positioning", "business-model", "market", "PRD", "prioritization", "metrics", "risk"]} onIndex={5} appear={lane1} lit={lit1} />
+          <Lane t={t} label="one primary job" chips={["explore", "discovery", "strategy", "positioning", "business-model", "market", "PRD", "prioritization", "metrics", "risk"]} onIndex={6} appear={lane1} lit={lit1} />
           <Lane t={t} label="≤ one overlay" chips={["website", "app / SaaS", "mobile", "agentic / AI", "internal"]} onIndex={3} appear={lane2} lit={lit2} />
         </div>
         <div style={{ fontFamily: MONO, fontSize: 26, color: t.accent, margin: "16px 0 12px", opacity: arrow }}>↓</div>
@@ -198,7 +198,7 @@ const SceneRoute: React.FC<{ t: Theme; dur: number }> = ({ t, dur }) => {
           })}
         </div>
         <div style={{ marginTop: 18, fontFamily: MONO, fontSize: 16.5, color: t.muted, opacity: counter }}>
-          <span style={{ color: t.ink, fontWeight: 600 }}>one job · one overlay</span> — read fully, <span style={{ color: t.accent }}>never all 15</span>
+          <span style={{ color: t.ink, fontWeight: 600 }}>one job · one overlay</span> — read fully, <span style={{ color: t.accent }}>never all 16</span>
         </div>
       </div>
     </AbsoluteFill>

@@ -22,5 +22,11 @@
     "prompt": "Produce a PRD for our new feature and hand it off to design and engineering.",
     "variants": ["no-skill", "current", "compressed-candidate"],
     "preserve": ["task success", "safety", "artifact completeness", "required-reference recall"]
+  },
+  {
+    "id": "retains-no-verdict-before-divergence",
+    "prompt": "A free tool already does the core of my side-project idea. Should I just keep it personal?",
+    "variants": ["no-skill", "current", "compressed-candidate"],
+    "preserve": ["task success", "safety", "artifact completeness", "required-reference recall"]
   }
 ]

@@ -2,7 +2,7 @@
 
 > Decide what to build, for whom, and why — then specify it precisely enough that design and engineering build the right thing. A faceted agent skill for the front of the product lifecycle: discovery, strategy, positioning, business model, market sizing, PRDs and acceptance criteria, prioritization, success metrics, and a living risk register.
 
-product owns the *decision* about what to build, not its execution. SKILL.md is a faceted router: select one primary job (of nine) and at most one surface overlay (of five) that reshapes the artifact for the product type — read only those references fully, never the whole library. Every claim is tagged Fact / Inference / Assumption; numbers carry source-calibrated confidence; prioritization runs every applicable framework and reports the divergence. Agentic/AI is a first-class surface: for a model that acts, the eval set *is* the acceptance criteria, gating launch. Installs as plain Agent Skills format (agentskills.io) on Claude Code, Codex, Cursor, Antigravity, opencode, Grok Build, Hermes, and more.
+product owns the *decision* about what to build, not its execution. SKILL.md is a faceted router: select one primary job (of ten) and at most one surface overlay (of five) that reshapes the artifact for the product type — read only those references fully, never the whole library. Every claim is tagged Fact / Inference / Assumption; numbers carry source-calibrated confidence; prioritization runs every applicable framework and reports the divergence. Agentic/AI is a first-class surface: for a model that acts, the eval set *is* the acceptance criteria, gating launch. Installs as plain Agent Skills format (agentskills.io) on Claude Code, Codex, Cursor, Antigravity, opencode, Grok Build, Hermes, and more.
 
 ## Install
 
@@ -18,9 +18,10 @@ product owns the *decision* about what to build, not its execution. SKILL.md is 
 - [docs/usage.md](https://raw.githubusercontent.com/gabros20/product-skill/main/docs/usage.md)
 - [docs/recipes.md](https://raw.githubusercontent.com/gabros20/product-skill/main/docs/recipes.md)
 
-## Reference inventory (`skills/product/references/`) — 15 files
+## Reference inventory (`skills/product/references/`) — 16 files
 
 ### Primary jobs (pick exactly one)
+- `opportunity.md` — explore a raw idea before any verdict: Vision playback, first-principles atomic need, expansion lenses, capability matrix + combination search (Kim & Mauborgne strategy canvas / ERRC), public-need mining, Exploration interview, Opportunity map with ≥3 shapes
 - `discovery.md` — validate the problem: Opportunity Solution Tree (Torres), JTBD (Christensen), The Mom Test, MITRE Problem Framing, Proof-of-Life probe
 - `strategy.md` — the bet: strategy kernel (Rumelt), strategy pyramid (Perri), product principles, Lean Canvas (Maurya), Foundation Sprint
 - `positioning.md` — the frame: Moore positioning statement & beachhead, Dunford's method, Value Proposition Canvas (Osterwalder)
